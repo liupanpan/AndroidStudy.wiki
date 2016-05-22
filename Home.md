@@ -1,2 +1,2 @@
 Welcome to the AndroidStudy wiki!
-![](http://www.360doc.com/content/12/1226/11/9200790_256337877.shtml)
+![](http://git.oschina.net/uploads/images/2016/0124/144520_16250281_447614.jpeg)
